@@ -1,0 +1,80 @@
+﻿
+Instruções: 
+    • Primeiramente, salve este formulário em seu computador.
+    • Papel A4. Formatação das margens: esquerda e superior 3 cm; direita e inferior 2 cm.
+    • Utilize Fonte Times New Roman 12, parágrafo justificado, espaço 1,5 cm no corpo do projeto e espaço simples no resumo, nas referências e em notas de rodapé. 
+    • Para citações diretas e indiretas, seguir a NBR 10520:2023 e para referências a NBR 6023:2018. 
+    • Em seguida, preencha os campos abaixo com as informações pertinentes.
+    • Após o preenchimento deste formulário, gere uma versão em PDF deste arquivo, que deverá ser anexada ao SGP – Sistema de Gestão de Projetos, no local indicado durante o cadastro do projeto de iniciação científica no site www.sgp.uem.br.
+
+Obs.: O preenchimento deste formulário é apenas uma etapa dos procedimentos para submissão de Projetos PIC, sendo necessário cadastrar o projeto e outras informações no site www.sgp.uem.br. 
+*Essas instruções deverão ser removidas desse documento após digitação do PROJETO.
+*Conforme Regulamento do Programa PIC, artigo 6º, parágrafo 1º, disponível no site: www.sgp.uem.br: o projeto PIC deve ser elaborado para 12 meses, sendo possível concluí-lo a partir do décimo mês de sua execução (não menos que isto).
+
+
+
+
+
+
+
+
+
+1. TÍTULO DO PROJETO: 
+TIMES 12, MAIÚSCULO, NEGRITO, CENTRALIZADO, SEM PONTO DE FINALIZAÇÃO. O ITÁLICO PODERÁ SER EMPREGADO EM TERMOS E EXPRESSÕES QUE REQUEIRAM TAL DESTAQUE. ENTRELINHAMENTO 
+SIMPLES.
+2. EQUIPE EXECUTORA:
+a) Nome do Acadêmico 1: Nome completo, somente com as iniciais em maiúsculo.
+b) Nome do Acadêmico 2 (se houver): Nome completo, somente com as iniciais em maiúsculo.
+c) Nome do Orientador: Dr.(a) Nome completo, somente com as iniciais em maiúsculo.
+d) Nome do Coorientador (se houver): Nome completo, somente com as iniciais em maiúsculo.
+e) Técnico-administrativo (se houver): Nome completo, somente com as iniciais em maiúsculo.
+Período de vigência do projeto. Assinale, abaixo, o período:
+(   ) 01/09/2026 a 31/08/2027 (data limite de submissão do projeto no SGP: 01/03/2026 a 30/06/2026).
+(   ) 01/11/2026 a 31/10/2027 (data limite de submissão do projeto no SGP: 01/07/2026 a 31/08/2026)
+3. PROJETO
+
+RESUMO (até 3.000 caracteres)
+A palavra RESUMO, em maiúsculo e negrito, deverá ser centralizada. O resumo, em parágrafo único sem adentramento e com entrelinhamento simples, poderá ter até 3.000 caracteres.). Ao final do resumo, deixe uma linha em branco e, na sequência, insira três palavras-chave, separadas por ponto. Exemplo: 
+Palavras-chave: Estudos Culturais. Literatura. Resistência. 
+    1 INTRODUÇÃO
+    2 JUSTIFICATIVAS
+    3  OBJETIVOS 
+3. 1 Geral
+3. 2 Específicos
+4. METODOLOGIA
+
+A Metodologia, compreendendo teoria-método e descrição do material/corpus a ser investigado, também deverá contemplar o Plano de trabalho individual, conforme segue abaixo:
+
+4.1 Plano de trabalho individual, detalhando as atividades específicas a serem desenvolvidas pelo(s) acadêmico(s) (máximo de 02 acadêmicos por projeto). 
+
+Descreva detalhadamente as atividades que serão desenvolvidas. Nos casos de PIC que serão desenvolvidos por dois alunos e cujas atividades sejam exatamente as mesmas para os dois, explicitar, na Metodologia, que se trata de práticas conjuntas, podendo utilizar um único quadro com a descrição Acadêmicos 1 e 2.  Após, preencha o cronograma de execução. 
+
+Acadêmico 1:
+Nº atividade	Descrição da atividade
+1)	-
+2)	-
+...	-
+Acadêmico 2 (facultativo):
+Nº atividade	Descrição da atividade
+1)	-
+2)	-
+...	-
+
+5. CRONOGRAMA
+CRONOGRAMA DE EXECUÇÃO (síntese das atividades a serem desenvolvidas no período de 12 meses)
+Nº da Atividade e sua descrição sucinta	Assinalar um “X” o mês em que a atividade será executada
+	1º	2º	3º	4º	5º	6º	7º	8º	9º	10º	11º	12º
+												
+												
+												
+												
+												
+												
+												
+												
+REFERÊNCIAS
+Utilize a NBR 6023:2018.
+Ex.1 (Livro): BEZERRA JUNIOR, B. D. Pesquisa educacional baseada em arte: artografia. Santa Maria: Editora da UFSM, 2013. 
+Ex.2 (Capítulo de livro): DIDI-HUBERMAN, G. Imagem-fato ou imagem-fetiche. In: DIDI-HUBERMAN, G. Imagens apesar de tudo. São Paulo: Editora 34, 2020. p. 79-129. 
+Ex.3 (Artigo de revista): BALDINI, L.; CHAVES, T. Do invisível ao nomeado: enquadramentos do humano. Trab. Ling. Aplic., Campinas, v. 2, n. 57, p. 799-820, maio/ago. 2018. Disponível em: https://periodicos.sbu.unicamp.br/ojs/index.php/tla/article/view/8652031. Acesso em: 7 maio 2023.
+

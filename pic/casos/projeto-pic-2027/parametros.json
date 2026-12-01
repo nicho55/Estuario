@@ -1,0 +1,21 @@
+{
+  "tipo": "projeto-pic",
+  "titulo": "Estuário: transcrição automática local de entrevistas de extensão universitária no Museu Virtual do Vale do Ivaí",
+  "disciplina_nome": "PIC/UEM",
+  "professor": null,
+  "obra_resenhada": null,
+  "equipe": {
+    "academico1": null,
+    "academico2": null,
+    "orientador": null,
+    "coorientador": null,
+    "tecnico": null
+  },
+  "vigencia": {"janela": "setembro", "ano": 2027},
+  "ajustes": {},
+  "_notas": {
+    "academico1": "vazio de propósito: o exportador usa aluno.nome de autouem/normas/uem.json (repo público não guarda nome completo nem RA)",
+    "orientador": "[não sei] quem orienta; sugestão em estado.md. O orientador é quem submete no SGP.",
+    "vigencia": "setembro/2027 = submissão no SGP de 01/03 a 30/06/2027 (Edital Permanente PIC, calendário sem ano, vale todo ano)"
+  }
+}

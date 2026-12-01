@@ -1,0 +1,20 @@
+{
+  "brasil1988": {"tipo": "site", "entidade": "BRASIL", "titulo": "Constituição da República Federativa do Brasil de 1988", "local": "Brasília, DF", "ano": 1988,
+                 "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm", "acesso": "2026-12-01"},
+  "brasil2018": {"tipo": "site", "entidade": "BRASIL", "titulo": "Lei nº 13.709, de 14 de agosto de 2018", "subtitulo": "Lei Geral de Proteção de Dados Pessoais (LGPD)", "local": "Brasília, DF", "ano": 2018,
+                 "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm", "acesso": "2026-12-01"},
+  "cns2016": {"tipo": "site", "entidade": "CONSELHO NACIONAL DE SAÚDE (Brasil)", "titulo": "Resolução nº 510, de 7 de abril de 2016", "local": "Brasília, DF", "ano": 2016,
+              "url": "https://conselho.saude.gov.br/resolucoes/2016/Reso510.pdf", "acesso": "2026-12-01"},
+  "almeida2015": {"tipo": "site", "autores": [["Almeida", "Luciane Pinho"]], "titulo": "A extensão universitária no Brasil", "subtitulo": "processos de aprendizagem a partir da experiência e do sentido",
+                  "site": "DIRE", "local": "Limoges, n. 7", "ano": 2015, "url": "http://epublications.unilim.fr/revues/dire", "acesso": "2026-12-01"},
+  "radford2022": {"tipo": "site", "autores": [["Radford", "Alec"], ["Kim", "Jong Wook"], ["Xu", "Tao"], ["Brockman", "Greg"], ["McLeavey", "Christine"], ["Sutskever", "Ilya"]],
+                  "titulo": "Robust speech recognition via large-scale weak supervision", "site": "arXiv", "ano": 2022, "url": "https://arxiv.org/abs/2212.04356", "acesso": "2026-12-01"},
+  "ardila2019": {"tipo": "site", "autores": [["Ardila", "Rosana"], ["Branson", "Megan"], ["Davis", "Kelly"], ["Henretty", "Michael"]],
+                 "titulo": "Common Voice", "subtitulo": "a massively-multilingual speech corpus", "site": "arXiv", "ano": 2019, "url": "https://arxiv.org/abs/1912.06670", "acesso": "2026-12-01"},
+  "gerganov2022": {"tipo": "site", "autores": [["Gerganov", "Georgi"]], "titulo": "whisper.cpp", "subtitulo": "port of OpenAI's Whisper model in C/C++", "site": "GitHub", "ano": 2022,
+                   "url": "https://github.com/ggml-org/whisper.cpp", "acesso": "2026-12-01"},
+  "systran2023": {"tipo": "site", "entidade": "SYSTRAN", "titulo": "faster-whisper", "subtitulo": "faster Whisper transcription with CTranslate2", "site": "GitHub", "ano": 2023,
+                  "url": "https://github.com/SYSTRAN/faster-whisper", "acesso": "2026-12-01"},
+  "tauri2024": {"tipo": "site", "entidade": "TAURI PROGRAMME", "titulo": "Tauri 2.0", "subtitulo": "documentação", "ano": 2024,
+                "url": "https://v2.tauri.app/", "acesso": "2026-12-01"}
+}

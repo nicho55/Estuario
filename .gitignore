@@ -1,0 +1,3 @@
+# documentos gerados levam nome completo do acadêmico (vem de autouem/normas/uem.json): ficam só na máquina
+pic/casos/*/saida/
+__pycache__/
